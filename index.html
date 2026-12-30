@@ -1,28 +1,26 @@
-<!DOCTYPE html>
+ï»¿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de Privacidade — SPTrilhos: Status Metrô e CPTM</title>
-<meta name="description" content="Política de privacidade do aplicativo SPTrilhos: Status Metrô e CPTM, desenvolvido por FasdSoloDev.">
+<title>PolÃ­tica de Privacidade â€” SPTrilhos: Status MetrÃ´ e CPTM</title>
+<meta name="description" content="PolÃ­tica de privacidade do aplicativo SPTrilhos: Status MetrÃ´ e CPTM, desenvolvido por FasdSoloDev.">
 <style>
   :root{
     --bg:#f6f7f9; --card:#ffffff; --ink:#141a21; --muted:#5b6673;
     --line:#e3e7ec; --accent:#0057b8; --accent-soft:#eaf2fb;
-    --warn-bg:#fff8e6; --warn-line:#f0c36d; --ok:#0a7d43;
   }
   @media (prefers-color-scheme: dark){
     :root{
       --bg:#0f1317; --card:#171c22; --ink:#e8ecf1; --muted:#98a4b3;
       --line:#28303a; --accent:#5aa2f0; --accent-soft:#16243a;
-      --warn-bg:#2a2110; --warn-line:#6b5220; --ok:#4ec98a;
     }
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{
     margin:0; background:var(--bg); color:var(--ink);
-    font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;
+    font:16px/1.75 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;
     -webkit-font-smoothing:antialiased;
   }
   .strip{height:5px;background:linear-gradient(90deg,
@@ -32,14 +30,9 @@
   header{padding:44px 0 26px;border-bottom:1px solid var(--line);margin-bottom:30px}
   .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
   h1{font-size:clamp(28px,5vw,40px);line-height:1.2;margin:.35em 0 .2em;letter-spacing:-.02em}
-  .sub{color:var(--muted);margin:0 0 18px;font-size:17px}
-  .badges{display:flex;flex-wrap:wrap;gap:8px}
-  .badge{font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:99px;
-    background:var(--card);border:1px solid var(--line);color:var(--muted)}
-  .badge.ok{color:var(--ok);border-color:var(--ok)}
+  .intro{color:var(--muted);margin:0 0 18px;font-size:17px}
   .updated{margin-top:18px;font-size:14px;color:var(--muted)}
   h2{font-size:22px;margin:44px 0 14px;letter-spacing:-.01em;scroll-margin-top:20px}
-  h2 .n{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:8px}
   h3{font-size:16.5px;margin:26px 0 8px}
   p{margin:0 0 14px}
   ul{margin:0 0 16px;padding-left:22px}
@@ -49,20 +42,6 @@
   code{background:var(--accent-soft);padding:2px 6px;border-radius:5px;font-size:14px;
     font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
   .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:0 0 22px}
-  .summary{border-left:4px solid var(--accent);background:var(--card);border-radius:0 14px 14px 0;
-    border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .summary strong{color:var(--accent)}
-  .toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:10px}
-  .toc ol{margin:10px 0 0;padding-left:20px;columns:2;column-gap:28px}
-  .toc li{font-size:14.5px;margin:.3em 0;break-inside:avoid}
-  @media(max-width:560px){.toc ol{columns:1}}
-  .note{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:12px;padding:14px 18px;font-size:15px;margin:0 0 22px}
-  table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:14.5px;
-    background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
-  th{background:var(--accent-soft);font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-  tr:last-child td{border-bottom:none}
-  td code{white-space:nowrap}
   footer{margin-top:52px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 </style>
 </head>
@@ -71,147 +50,86 @@
 <div class="wrap">
 
 <header>
-  <div class="kicker">FasdSoloDev · SPTrilhos</div>
-  <h1>Política de Privacidade</h1>
-  <p class="sub">SPTrilhos: Status Metrô e CPTM — aplicativo gratuito de acompanhamento do status das linhas de metrô e trem da região metropolitana de São Paulo.</p>
-  <div class="badges">
-    <span class="badge ok">Sem cadastro</span>
-    <span class="badge ok">Sem servidor de dados pessoais</span>
-    <span class="badge">Notificações via Firebase</span>
-    <span class="badge">Contém anúncios (AdMob)</span>
-  </div>
-  <p class="updated">Última atualização: <strong>30 de dezembro de 2026</strong></p>
+  <div class="kicker">FasdSoloDev Â· SPTrilhos</div>
+  <h1>PolÃ­tica de Privacidade â€” SP Trilhos</h1>
+  <p class="intro">O aplicativo SP Trilhos foi desenvolvido como um serviÃ§o gratuito. Este serviÃ§o Ã© fornecido sem custo e destina-se ao uso como estÃ¡.</p>
+  <p class="updated">Ãšltima atualizaÃ§Ã£o: <strong>22 de novembro de 2026</strong></p>
 </header>
 
-<div class="card summary">
-  <p><strong>Resumo.</strong> O SP Trilhos não pede cadastro e não coleta nome, e-mail, telefone, localização precisa ou histórico de navegação. Favoritos, cache e estado de notificações ficam <strong>apenas no seu aparelho</strong>. O aplicativo usa os SDKs do Google — Firebase Cloud Messaging (notificações) e Google AdMob (anúncios) — que tratam identificadores de dispositivo sob responsabilidade do próprio Google, conforme detalhado abaixo.</p>
-</div>
-
-<nav class="toc">
-  <strong>Nesta página</strong>
-  <ol>
-    <li><a href="#s1">Coleta e uso de informações</a></li>
-    <li><a href="#s2">Notificações (FCM)</a></li>
-    <li><a href="#s3">Anúncios (AdMob)</a></li>
-    <li><a href="#s4">Infraestrutura (Cloudflare)</a></li>
-    <li><a href="#s5">Dados públicos</a></li>
-    <li><a href="#s6">Permissões do aplicativo</a></li>
-    <li><a href="#s7">Segurança</a></li>
-    <li><a href="#s8">Exclusão de dados</a></li>
-    <li><a href="#s9">Alterações nesta política</a></li>
-    <li><a href="#s10">Contato</a></li>
-  </ol>
-</nav>
-
-<p>O SP Trilhos foi desenvolvido como um serviço gratuito. Este serviço é fornecido sem custo e destina-se ao uso "como está".</p>
-
-<h2 id="s1"><span class="n">1.</span>Coleta e uso de informações</h2>
-<p>O aplicativo <strong>não exige cadastro</strong> e não coleta, armazena ou compartilha dados pessoais identificáveis — como nome, e-mail, telefone, localização precisa ou histórico de navegação — em servidores do desenvolvedor.</p>
-<p>As únicas informações guardadas ficam <strong>localmente no seu dispositivo</strong>:</p>
+<h2>1. Coleta e Uso de InformaÃ§Ãµes</h2>
+<p>O SP Trilhos nÃ£o exige cadastro e nÃ£o coleta, armazena ou compartilha dados pessoais dos usuÃ¡rios (como nome, e-mail, telefone, localizaÃ§Ã£o precisa ou histÃ³rico de navegaÃ§Ã£o) em servidores prÃ³prios.</p>
+<p>As Ãºnicas informaÃ§Ãµes armazenadas localmente no seu dispositivo sÃ£o:</p>
 <ul>
-  <li>a lista de linhas que você marcou como favoritas;</li>
-  <li>o último status conhecido de cada linha favorita (para evitar notificações duplicadas);</li>
-  <li>cache temporário dos dados de status (para funcionamento offline).</li>
+  <li>A lista de linhas que vocÃª marcou como favoritas</li>
+  <li>O estado atual do status de cada linha favorita (para evitar notificaÃ§Ãµes duplicadas)</li>
+  <li>Cache temporÃ¡rio dos dados de status (para funcionar offline)</li>
 </ul>
-<p>Essas informações <strong>nunca são enviadas para fora do seu aparelho</strong> nem ficam acessíveis ao desenvolvedor.</p>
-<div class="note">Os SDKs de terceiros descritos nas seções 2, 3 e 4 podem coletar identificadores de dispositivo por conta própria. Essa coleta é feita pelo Google, não pelo desenvolvedor do SP Trilhos, e está detalhada nas próximas seções.</div>
+<p>Essas informaÃ§Ãµes nunca sÃ£o enviadas para fora do seu aparelho.</p>
 
-<h2 id="s2"><span class="n">2.</span>Notificações (Firebase Cloud Messaging)</h2>
-<p>Para entregar alertas sobre problemas nas suas linhas favoritas, o aplicativo usa o Firebase Cloud Messaging (FCM), serviço fornecido pelo Google.</p>
-<p>O FCM utiliza um <strong>token de dispositivo</strong> único, que:</p>
+<h2>2. NotificaÃ§Ãµes (Firebase Cloud Messaging)</h2>
+<p>Para entregar alertas sobre problemas nas suas linhas favoritas, o aplicativo utiliza o serviÃ§o Firebase Cloud Messaging (FCM), fornecido pelo Google.</p>
+<p>O FCM utiliza um token de dispositivo Ãºnico, que Ã©:</p>
 <ul>
-  <li>é gerado automaticamente pelo Google Play Services no seu aparelho;</li>
-  <li>é armazenado pelo Google — não pelo desenvolvedor do SP Trilhos;</li>
-  <li>serve apenas para entregar as notificações das linhas que você favoritou.</li>
+  <li>Gerado automaticamente pelo Google Play Services no seu aparelho</li>
+  <li>Armazenado pelo Google (nÃ£o pelo desenvolvedor do SP Trilhos)</li>
+  <li>Utilizado apenas para entregar as notificaÃ§Ãµes das linhas que vocÃª favoritou</li>
 </ul>
-<p>O desenvolvedor não tem acesso ao token individual do seu dispositivo e não consegue associá-lo à sua identidade. Os alertas são publicados em <strong>tópicos públicos</strong> (por exemplo, <code>linha-1-azul</code>), e somente aparelhos que se inscreveram naquele tópico recebem a mensagem. A inscrição no tópico acontece no seu aparelho.</p>
+<p>O desenvolvedor do SP Trilhos nÃ£o tem acesso ao token do seu dispositivo, nem consegue associÃ¡-lo Ã  sua identidade. As notificaÃ§Ãµes sÃ£o enviadas para tÃ³picos pÃºblicos (ex.: "linha-1-azul"), e apenas aparelhos que se inscreveram nesses tÃ³picos recebem o alerta.</p>
 
-<h2 id="s3"><span class="n">3.</span>Anúncios (Google AdMob)</h2>
-<p>Para manter o aplicativo gratuito, utilizamos o Google AdMob. O AdMob pode coletar e usar identificadores do dispositivo — como o <strong>ID de publicidade do Android</strong> — para exibir e mensurar anúncios. Conforme a política do Google, o SDK também pode usar <strong>localização aproximada</strong> (derivada de dados de rede, não do GPS) e diagnósticos de publicidade.</p>
-<p>Você tem controle sobre isso:</p>
+<h2>3. AnÃºncios (Google AdMob)</h2>
+<p>Para manter o aplicativo gratuito, utilizamos o serviÃ§o de publicidade Google AdMob. O AdMob pode coletar e usar dados de identificaÃ§Ã£o do dispositivo (como o ID de publicidade do Android) para exibir anÃºncios.</p>
+<p>VocÃª pode controlar o uso do ID de publicidade nas configuraÃ§Ãµes do seu dispositivo Android (ConfiguraÃ§Ãµes &gt; Privacidade &gt; AnÃºncios).</p>
+<p>Para saber mais sobre como o Google gerencia os dados nos anÃºncios, acesse:<br>
+<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+
+<h2>4. Infraestrutura (Cloudflare)</h2>
+<p>Os dados de status exibidos no aplicativo sÃ£o processados por um servidor (Cloudflare Worker) fornecido pela Cloudflare, Inc. Esse servidor:</p>
 <ul>
-  <li><strong>Publicidade Android:</strong> <em>Configurações ? Privacidade ? Anúncios</em> — para redefinir ou apagar o ID de publicidade e desativar a personalização.</li>
-  <li><strong>Opt-out global:</strong> <a href="https://adssettings.google.com">adssettings.google.com</a>.</li>
-  <li><strong>Política do Google:</strong> <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+  <li>Consulta periodicamente as informaÃ§Ãµes pÃºblicas do MetrÃ´, CPTM e ConcessionÃ¡rias</li>
+  <li>NÃ£o registra IP, dados de dispositivo ou identificadores dos usuÃ¡rios</li>
+  <li>NÃ£o armazena informaÃ§Ãµes pessoais</li>
+  <li>Apenas repassa dados pÃºblicos de status das linhas</li>
 </ul>
-<p>O desenvolvedor do SP Trilhos não recebe, não acessa e não armazena os dados coletados pelo AdMob.</p>
+<p>PolÃ­tica de privacidade da Cloudflare: <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></p>
 
-<h2 id="s4"><span class="n">4.</span>Infraestrutura (Cloudflare)</h2>
-<p>Os dados de status exibidos no aplicativo são processados por um servidor (<em>Cloudflare Worker</em>) fornecido pela Cloudflare, Inc. Esse servidor:</p>
+<h2>5. Dados PÃºblicos</h2>
+<p>As informaÃ§Ãµes exibidas sobre o status das linhas de metrÃ´ e trem sÃ£o obtidas da API pÃºblica da Trilhos Agora e de canais oficiais das concessionÃ¡rias. Esses dados sÃ£o pÃºblicos e nÃ£o constituem informaÃ§Ãµes pessoais.</p>
+
+<h2>6. PermissÃµes do Aplicativo</h2>
+<p>O aplicativo solicita as seguintes permissÃµes no Android:</p>
 <ul>
-  <li>consulta periodicamente as informações públicas do Metrô, da CPTM e das concessionárias;</li>
-  <li>não registra IP, dados de dispositivo nem identificadores dos usuários;</li>
-  <li>não armazena informações pessoais;</li>
-  <li>apenas repassa os dados públicos de status das linhas.</li>
+  <li><strong>Internet</strong>: para consultar o status das linhas</li>
+  <li><strong>NotificaÃ§Ãµes</strong>: para alertar sobre problemas nas linhas favoritas (Android 13+)</li>
+  <li><strong>Acesso Ã  rede</strong>: para garantir que o widget atualize apenas quando houver conexÃ£o</li>
 </ul>
-<p>Política de privacidade da Cloudflare: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></p>
 
-<h2 id="s5"><span class="n">5.</span>Dados públicos</h2>
-<p>As informações sobre o status das linhas de metrô e trem são obtidas da API pública da Trilhos Agora e de canais oficiais das concessionárias. Trata-se de dados públicos sobre o serviço de transporte, e <strong>não constituem informações pessoais</strong> de nenhum usuário.</p>
+<h2>7. AlteraÃ§Ãµes nesta PolÃ­tica</h2>
+<p>Podemos atualizar nossa PolÃ­tica de Privacidade de tempos em tempos. Recomendamos que vocÃª revise esta pÃ¡gina periodicamente. Qualquer alteraÃ§Ã£o entra em vigor imediatamente apÃ³s a publicaÃ§Ã£o nesta pÃ¡gina.</p>
 
-<h2 id="s6"><span class="n">6.</span>Permissões do aplicativo</h2>
-<table>
-  <thead><tr><th>Permissão Android</th><th>Para quê</th></tr></thead>
-  <tbody>
-    <tr><td><code>INTERNET</code></td><td>Consultar o status das linhas e carregar os anúncios.</td></tr>
-    <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Saber se há conexão ativa, para que o widget e as atualizações só rodem com internet disponível.</td></tr>
-    <tr><td><code>POST_NOTIFICATIONS</code></td><td>Exibir os alertas de problema nas linhas favoritas (obrigatória a partir do Android 13; pode ser negada sem prejuízo ao uso do app).</td></tr>
-  </tbody>
-</table>
-<p>O aplicativo <strong>não</strong> solicita acesso a localização precisa, contatos, câmera, microfone, arquivos ou fotos.</p>
+<h2>8. Contato</h2>
+<p>Se vocÃª tiver alguma dÃºvida sobre esta PolÃ­tica de Privacidade, entre em contato pelo e-mail do suporte cadastrado na Google Play Store.</p>
 
-<h2 id="s7"><span class="n">7.</span>Segurança</h2>
-<p>Os dados locais ficam na área privada que o Android reserva ao aplicativo, isolada das demais aplicações pelo próprio sistema operacional. As consultas de status são feitas sobre dados públicos e não carregam nenhuma informação que identifique você.</p>
+<h2>9. ExclusÃ£o de dados â€” SPTrilhos: Status MetrÃ´ e CPTM</h2>
+<p>O aplicativo SPTrilhos: Status MetrÃ´ e CPTM, desenvolvido por FasdSoloDev, nÃ£o coleta nem armazena dados pessoais em servidores prÃ³prios. Ainda assim, oferecemos um meio simples de excluir qualquer informaÃ§Ã£o relacionada ao uso do app.</p>
 
-<h2 id="s8"><span class="n">8.</span>Exclusão de dados</h2>
-<p>Como o aplicativo não mantém dados pessoais em servidores, a exclusão é feita <strong>por você mesmo, no aparelho, de forma imediata e definitiva</strong>.</p>
-<table>
-  <thead><tr><th>Dado</th><th>Onde fica</th><th>Como excluir</th><th>Retenção</th></tr></thead>
-  <tbody>
-    <tr>
-      <td>Linhas favoritas, cache de status e estado de notificações</td>
-      <td>Só no seu aparelho</td>
-      <td>Limpar dados ou desinstalar o app</td>
-      <td>Até você apagar. Não há cópia em servidor.</td>
-    </tr>
-    <tr>
-      <td>Token de notificação push (FCM)</td>
-      <td>Google (Firebase)</td>
-      <td>Invalidado automaticamente ao desinstalar ou limpar dados</td>
-      <td>Gerido pelo Google; o desenvolvedor não tem acesso.</td>
-    </tr>
-    <tr>
-      <td>ID de publicidade e diagnósticos (AdMob)</td>
-      <td>Google / Android</td>
-      <td>Redefinir ou apagar em <em>Configurações ? Privacidade ? Anúncios</em></td>
-      <td>Conforme a política do Google.</td>
-    </tr>
-    <tr>
-      <td>Consultas de status (Cloudflare Worker)</td>
-      <td>Sem registro</td>
-      <td>Não se aplica</td>
-      <td>Nenhum IP, identificador ou histórico é guardado — não há o que excluir.</td>
-    </tr>
-  </tbody>
-</table>
-<h3>Passo a passo no aparelho</h3>
+<h3>Como solicitar a exclusÃ£o dos seus dados</h3>
 <ul>
-  <li><strong>Opção A:</strong> <em>Configurações ? Aplicativos ? SPTrilhos ? Armazenamento ? Limpar dados</em>.</li>
-  <li><strong>Opção B:</strong> desinstalar o aplicativo.</li>
+  <li><strong>Diretamente no aparelho (imediato):</strong> em ConfiguraÃ§Ãµes do Android â†’ Apps â†’ SPTrilhos â†’ Armazenamento â†’ Limpar dados, ou desinstalando o aplicativo. Isso remove definitivamente, no mesmo momento, tudo o que o app guarda: linhas favoritas, cache de status, estado de notificaÃ§Ãµes e inscriÃ§Ãµes em tÃ³picos de alerta.</li>
+  <li><strong>Por e-mail (com confirmaÃ§Ã£o):</strong> envie mensagem para fabio.deus.79@gmail.com com o assunto "SolicitaÃ§Ã£o de exclusÃ£o de dados â€” SPTrilhos". Respondemos confirmando que nenhum dado estÃ¡ armazenado em servidores do desenvolvedor e, se necessÃ¡rio, orientamos os passos acima.</li>
 </ul>
-<p>Qualquer uma das duas remove imediatamente favoritos, cache, estado de notificações e inscrições nos tópicos de alerta. <strong>Depois disso, nenhum dado é mantido pelo desenvolvedor, e não existem backups ou períodos adicionais de retenção.</strong></p>
-<h3>Solicitação por e-mail</h3>
-<p>Se preferir, envie mensagem para <a href="mailto:fabio.deus.79@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20exclus%C3%A3o%20de%20dados%20%E2%80%94%20SPTrilhos">fabio.deus.79@gmail.com</a> com o assunto <em>"Solicitação de exclusão de dados — SPTrilhos"</em>. Respondemos confirmando que não há dados armazenados em servidores do desenvolvedor e orientando os passos acima.</p>
 
-<h2 id="s9"><span class="n">9.</span>Alterações nesta política</h2>
-<p>Esta Política de Privacidade pode ser atualizada de tempos em tempos. Recomendamos revisar esta página periodicamente. Qualquer alteração entra em vigor imediatamente após a publicação neste endereço, com a data do topo atualizada.</p>
-
-<h2 id="s10"><span class="n">10.</span>Contato</h2>
-<p>Dúvidas sobre esta política ou sobre o tratamento de dados: <a href="mailto:fabio.deus.79@gmail.com">fabio.deus.79@gmail.com</a> (e-mail de suporte cadastrado na Google Play Store).</p>
+<h3>Quais dados sÃ£o excluÃ­dos ou mantidos, e por quanto tempo</h3>
+<ul>
+  <li><strong>Linhas favoritas, cache de status e estado de notificaÃ§Ãµes:</strong> ficam somente no seu aparelho. SÃ£o excluÃ­dos imediatamente ao limpar os dados ou desinstalar. NÃ£o existe cÃ³pia em servidor nem perÃ­odo adicional de retenÃ§Ã£o.</li>
+  <li><strong>Token de notificaÃ§Ãµes push (Firebase Cloud Messaging):</strong> gerenciado pelo Google; Ã© invalidado automaticamente na desinstalaÃ§Ã£o ou ao limpar os dados. O desenvolvedor nÃ£o tem acesso a esse token.</li>
+  <li><strong>ID de publicidade (Google AdMob):</strong> gerenciado pelo Google/Android; vocÃª pode redefini-lo em ConfiguraÃ§Ãµes â†’ Privacidade â†’ AnÃºncios. NÃ£o Ã© retido pelo desenvolvedor.</li>
+  <li><strong>LocalizaÃ§Ã£o aproximada e diagnÃ³sticos usados para anÃºncios (AdMob):</strong> retidos e excluÃ­dos conforme a polÃ­tica do prÃ³prio Google (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). O desenvolvedor nÃ£o acessa esses dados.</li>
+  <li><strong>Consultas de status (servidor do app / Cloudflare):</strong> sÃ£o anÃ´nimas â€” nenhum IP, identificador ou histÃ³rico de uso Ã© registrado. NÃ£o hÃ¡ o que excluir.</li>
+</ul>
+<p>ApÃ³s a exclusÃ£o no aparelho, nenhum dado Ã© mantido pelo desenvolvedor, e nÃ£o hÃ¡ backups ou perÃ­odos de armazenamento adicionais.</p>
 
 <footer>
-  <p>© 2026 FasdSoloDev · SPTrilhos: Status Metrô e CPTM<br>
-  Este documento não é vinculado ao Metrô de São Paulo, à CPTM ou às concessionárias de transporte. As marcas citadas pertencem aos seus respectivos titulares.</p>
+  <p>Â© 2026 FasdSoloDev Â· SPTrilhos: Status MetrÃ´ e CPTM</p>
 </footer>
 
 </div>
